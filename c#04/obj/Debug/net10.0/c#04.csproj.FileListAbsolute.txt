@@ -1,0 +1,15 @@
+D:\ROUTE\c#04\c#04\bin\Debug\net10.0\c#04.exe
+D:\ROUTE\c#04\c#04\bin\Debug\net10.0\c#04.deps.json
+D:\ROUTE\c#04\c#04\bin\Debug\net10.0\c#04.runtimeconfig.json
+D:\ROUTE\c#04\c#04\bin\Debug\net10.0\c#04.dll
+D:\ROUTE\c#04\c#04\bin\Debug\net10.0\c#04.pdb
+D:\ROUTE\c#04\c#04\obj\Debug\net10.0\c#04.GeneratedMSBuildEditorConfig.editorconfig
+D:\ROUTE\c#04\c#04\obj\Debug\net10.0\c#04.AssemblyInfoInputs.cache
+D:\ROUTE\c#04\c#04\obj\Debug\net10.0\c#04.AssemblyInfo.cs
+D:\ROUTE\c#04\c#04\obj\Debug\net10.0\c#04.csproj.CoreCompileInputs.cache
+D:\ROUTE\c#04\c#04\obj\Debug\net10.0\c#04.dll
+D:\ROUTE\c#04\c#04\obj\Debug\net10.0\refint\c#04.dll
+D:\ROUTE\c#04\c#04\obj\Debug\net10.0\c#04.pdb
+D:\ROUTE\c#04\c#04\obj\Debug\net10.0\c#04.genruntimeconfig.cache
+D:\ROUTE\c#04\c#04\obj\Debug\net10.0\ref\c#04.dll
+D:\ROUTE\c#04\c#04\obj\Debug\net10.0\c#04.csproj.Up2Date
